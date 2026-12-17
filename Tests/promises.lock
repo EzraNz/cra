@@ -4036,6 +4036,12 @@
 #1911  Packages/CraCore/Tests/CraCoreTests/BoostPickerTests.swift::outlinesUndoBoostSize  2dda1b4c7735
 #1911  Tests/Scenarios/zap-boost-size-outline.scenario  1ae44a0cc81f
 #1913  Tests/StoreTests.swift::diaProfiles  65e36fb21675
+#1920  Packages/CraCore/Tests/CraCoreTests/HomeSpaceSitesTests.swift::aSpaceShowsItsOwnRowOrTheShared  a60443bee337
+#1920  Packages/CraCore/Tests/CraCoreTests/HomeSpaceSitesTests.swift::addingKeepsTheRowsRules  040776d55de6
+#1920  Packages/CraCore/Tests/CraCoreTests/HomeSpaceSitesTests.swift::noOwnRowWritesNothing  b41b3f63f042
+#1920  Packages/CraCore/Tests/CraCoreTests/HomeSpaceSitesTests.swift::savesLoadsAndShrugsOffHandEdits  d85b5f4981ed
+#1920  Packages/CraCore/Tests/CraCoreTests/HomeSpaceSitesTests.swift::theSwitchCopiesThenLetsGo  826632e8a4d9
+#1920  Tests/Scenarios/home-page-space-sites.scenario  a031c6c2712f
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::aFrameWithoutATapDoesNothing  ddb0de68baae
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::aTappedLinkToAnotherAppsAddressOpensThatApp  4c21b7b69b3b
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::theAppsOwnAddressesStay  6d4433526f85
