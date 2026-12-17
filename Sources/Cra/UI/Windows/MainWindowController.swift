@@ -2104,6 +2104,9 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, BrowserM
 
     var isImportVisible: Bool { importWindow?.window?.isVisible == true }
 
+    /// The first launch's intro over the onboarding cover, while it plays (#1877).
+    var importIntro: FirstLaunchIntroPlayer? { importWindow?.intro }
+
     /// Close whatever transient UI is up (used by cra://dismiss for scripting).
     func dismissTransientUI() {
         if let window { ExtensionPageWindow.dismiss(owner: window) }

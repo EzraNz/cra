@@ -164,6 +164,9 @@ final class ImportFlowModel {
     /// First launch: the flow is the onboarding, so it cannot be closed, only skipped or finished.
     let firstRun: Bool
 
+    /// The first launch's intro over the cover (#1877), while it plays.
+    private(set) var intro: FirstLaunchIntroPlayer?
+
     let onClose: () -> Void
 
     private let onFinish: (ImportOutcome) -> Void
@@ -179,6 +182,23 @@ final class ImportFlowModel {
         setAsDefault = !system.isDefaultBrowser
         addToDock = !system.isInDock
         launchAtLogin = system.launchesAtLogin
+        if firstRun { startIntro() }
+    }
+
+    /// Once per Mac, before the cover; never with Reduce Motion on. A scenario's copy behind the user's windows
+    /// (CRA_TEST_BACKGROUND) plays it muted.
+    private func startIntro() {
+        let start = FirstLaunchIntro.start(firstRun: firstRun, played: store.settings.introPlayed,
+                                           reduceMotion: ReduceMotion.isOn, testCopy: HitchMonitor.background)
+        switch start {
+        case .plays(let muted): CraLog.note("first launch intro: plays\(muted ? ", muted" : "")")
+        case .notFirstLaunch: return
+        case .alreadyPlayed: CraLog.note("first launch intro: not shown, played before")
+        case .reduceMotion: CraLog.note("first launch intro: not shown, Reduce motion is on")
+        }
+        guard case .plays(let muted) = start else { return }
+        store.settings.introPlayed = true
+        intro = FirstLaunchIntroPlayer(muted: muted) { [weak self] _ in self?.intro = nil }
     }
 }
 
@@ -764,6 +784,8 @@ final class ImportWindowController: NSWindowController, NSWindowDelegate {
     }
 
     required init?(coder: NSCoder) { fatalError() }
+
+    var intro: FirstLaunchIntroPlayer? { model.intro }
 
     func show(over parent: NSWindow?) {
         guard let window else { return }
