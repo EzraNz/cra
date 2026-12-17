@@ -93,6 +93,7 @@ extension MainWindowController {
             SidebarDensitySetting.current = store.settings.tabSize
             SpaceListView.densityChanged()
             FavoritesGridView.densityChanged()
+            SpaceHeaderView.densityChanged()
             SpaceDockView.densityChanged()
             NowPlayingIslandCardView.densityChanged()
             SidebarURLPill.densityChanged()

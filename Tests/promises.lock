@@ -2571,7 +2571,7 @@
 #1148  Tests/Scenarios/idn-address-unicode.scenario  66109473b45f
 #1149  Packages/CraCore/Tests/CraCoreTests/ReloadClickTests.swift::commandClickDuplicates  ee9d6b79a9d7
 #1149  Tests/Scenarios/reload-cmd-click-duplicate.scenario  75eec196ec03
-#1152  Packages/CraCore/Tests/CraCoreTests/SidebarDensityTests.swift::theSlidersGoALittlePastArcs  48f6045bae5d
+#1152  Packages/CraCore/Tests/CraCoreTests/SidebarDensityTests.swift::theSlidersGoALittlePastArcs  80dc319b4f44
 #1152  Tests/Scenarios/tab-size-past-arc.scenario  34195e62c149
 #1155  Tests/BrowserManagerLifecycleTests.swift::mainDocumentLoadingCase  74ff2e9c848a
 #1155  Tests/Scenarios/loading-bar-late-frame.scenario  2c045e201dc4
@@ -4024,6 +4024,8 @@
 #1911  Packages/CraCore/Tests/CraCoreTests/BoostPickerTests.swift::outlinesUndoBoostSize  2dda1b4c7735
 #1911  Tests/Scenarios/zap-boost-size-outline.scenario  1ae44a0cc81f
 #1913  Tests/StoreTests.swift::diaProfiles  65e36fb21675
+#1919  Packages/CraCore/Tests/CraCoreTests/SidebarDensityTests.swift::favoritesAndSpaceNameGrowWithTheTextSize  cc186cac87be
+#1919  Tests/Scenarios/favorites-grow-with-text-size.scenario  ecb3af04f74e
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::aFrameWithoutATapDoesNothing  ddb0de68baae
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::aTappedLinkToAnotherAppsAddressOpensThatApp  4c21b7b69b3b
 crash-1086-external-schemes Packages/CraCore/Tests/CraCoreTests/MobileExternalLinksTests.swift::theAppsOwnAddressesStay  6d4433526f85
